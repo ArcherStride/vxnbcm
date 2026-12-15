@@ -1,0 +1,12 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+"""ta.crossunder: Fixed causal sequence contract."""
+
+from ..calculus import clean
+
+
+def compute(*, left, right):
+    left, right = clean(left), clean(right)
+    a, b = left.shift(1), right.shift(1)
+    down = (left < right) & (a >= b)
+    valid = left.notna() & right.notna() & a.notna() & b.notna()
+    return (down).astype(float).where(valid).rename("crossunder")

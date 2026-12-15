@@ -1,0 +1,11 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+"""ta.rocr: Computation wrapper for the pinned dependency with canonical outputs."""
+
+from pandas_ta_classic.momentum.rocr import rocr as _calculate
+
+from ..common import named_series
+
+
+def compute(*, close, length, talib):
+    result = _calculate(close=close, length=length, talib=talib)
+    return named_series(result, "ta.rocr", "rocr")

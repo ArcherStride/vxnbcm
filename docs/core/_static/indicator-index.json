@@ -1,0 +1,1980 @@
+[
+  {
+    "id": "ta.aberration",
+    "name": "Aberration volatility channel",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "aberration.md"
+  },
+  {
+    "id": "ta.ac",
+    "name": "Acceleration Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "ac.md"
+  },
+  {
+    "id": "ta.accbands",
+    "name": "Acceleration Bands",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "accbands.md"
+  },
+  {
+    "id": "ta.ad",
+    "name": "Accumulation/Distribution Line",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "ad.md"
+  },
+  {
+    "id": "ta.adosc",
+    "name": "Chaikin Accumulation/Distribution Oscillator",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "adosc.md"
+  },
+  {
+    "id": "ta.adr",
+    "name": "Average intrabar range",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "adr.md"
+  },
+  {
+    "id": "ta.adx",
+    "name": "Average Directional Index",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "adx.md"
+  },
+  {
+    "id": "ta.adxr",
+    "name": "Average Directional Index Rating",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "adxr.md"
+  },
+  {
+    "id": "ta.alligator",
+    "name": "Alligator moving averages",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "alligator.md"
+  },
+  {
+    "id": "ta.alma",
+    "name": "Arnaud Legoux Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "alma.md"
+  },
+  {
+    "id": "ta.amat",
+    "name": "Archer Moving Average Trend",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "amat.md"
+  },
+  {
+    "id": "ta.anchored_vwap",
+    "name": "Condition-anchored VWAP",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "anchored_vwap.md"
+  },
+  {
+    "id": "ta.anchored_vwap_bands",
+    "name": "Condition-anchored VWAP bands",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "anchored_vwap_bands.md"
+  },
+  {
+    "id": "ta.ao",
+    "name": "Awesome Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "ao.md"
+  },
+  {
+    "id": "ta.aobv",
+    "name": "Archer On-Balance Volume",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "aobv.md"
+  },
+  {
+    "id": "ta.apo",
+    "name": "Absolute Price Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "apo.md"
+  },
+  {
+    "id": "ta.aroon",
+    "name": "Aroon",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "aroon.md"
+  },
+  {
+    "id": "ta.atr",
+    "name": "Average True Range",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "atr.md"
+  },
+  {
+    "id": "ta.atr_stop",
+    "name": "ATR trailing stop",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "atr_stop.md"
+  },
+  {
+    "id": "ta.avgprice",
+    "name": "Average OHLC price",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "avgprice.md"
+  },
+  {
+    "id": "ta.avolume",
+    "name": "Annualized historical volatility",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "avolume.md"
+  },
+  {
+    "id": "ta.barssince",
+    "name": "Bars since condition",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "barssince.md"
+  },
+  {
+    "id": "ta.bbands",
+    "name": "Bollinger Bands",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "bbands.md"
+  },
+  {
+    "id": "ta.beta",
+    "name": "Rolling beta",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "beta.md"
+  },
+  {
+    "id": "ta.bias",
+    "name": "Bias",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "bias.md"
+  },
+  {
+    "id": "ta.bop",
+    "name": "Balance of Power",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "bop.md"
+  },
+  {
+    "id": "ta.brar",
+    "name": "BRAR sentiment indicators",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "brar.md"
+  },
+  {
+    "id": "ta.cci",
+    "name": "Commodity Channel Index",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "cci.md"
+  },
+  {
+    "id": "ta.cdl_doji",
+    "name": "Doji",
+    "category": "Candles and patterns",
+    "aliases": [],
+    "status": "Available",
+    "href": "cdl_doji.md"
+  },
+  {
+    "id": "ta.cdl_engulfing",
+    "name": "Engulfing pattern",
+    "category": "Candles and patterns",
+    "aliases": [],
+    "status": "Available",
+    "href": "cdl_engulfing.md"
+  },
+  {
+    "id": "ta.cdl_eveningstar",
+    "name": "Evening Star",
+    "category": "Candles and patterns",
+    "aliases": [],
+    "status": "Available",
+    "href": "cdl_eveningstar.md"
+  },
+  {
+    "id": "ta.cdl_hammer",
+    "name": "Hammer",
+    "category": "Candles and patterns",
+    "aliases": [],
+    "status": "Available",
+    "href": "cdl_hammer.md"
+  },
+  {
+    "id": "ta.cdl_harami",
+    "name": "Harami",
+    "category": "Candles and patterns",
+    "aliases": [],
+    "status": "Available",
+    "href": "cdl_harami.md"
+  },
+  {
+    "id": "ta.cdl_inside",
+    "name": "Inside bar",
+    "category": "Candles and patterns",
+    "aliases": [],
+    "status": "Available",
+    "href": "cdl_inside.md"
+  },
+  {
+    "id": "ta.cdl_marubozu",
+    "name": "Marubozu",
+    "category": "Candles and patterns",
+    "aliases": [],
+    "status": "Available",
+    "href": "cdl_marubozu.md"
+  },
+  {
+    "id": "ta.cdl_morningstar",
+    "name": "Morning Star",
+    "category": "Candles and patterns",
+    "aliases": [],
+    "status": "Available",
+    "href": "cdl_morningstar.md"
+  },
+  {
+    "id": "ta.cdl_pattern",
+    "name": "Pattern dispatcher",
+    "category": "Candles and patterns",
+    "aliases": [],
+    "status": "Pattern deferred",
+    "href": "cdl_pattern.md"
+  },
+  {
+    "id": "ta.cdl_shootingstar",
+    "name": "Shooting Star",
+    "category": "Candles and patterns",
+    "aliases": [],
+    "status": "Available",
+    "href": "cdl_shootingstar.md"
+  },
+  {
+    "id": "ta.cdl_z",
+    "name": "Candle z-score",
+    "category": "Candles and patterns",
+    "aliases": [],
+    "status": "Available",
+    "href": "cdl_z.md"
+  },
+  {
+    "id": "ta.ce",
+    "name": "Chandelier Exit",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "ce.md"
+  },
+  {
+    "id": "ta.cfo",
+    "name": "Chande Forecast Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "cfo.md"
+  },
+  {
+    "id": "ta.cg",
+    "name": "Center of Gravity Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "cg.md"
+  },
+  {
+    "id": "ta.change",
+    "name": "Interval change",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "change.md"
+  },
+  {
+    "id": "ta.chop",
+    "name": "Choppiness Index",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "chop.md"
+  },
+  {
+    "id": "ta.cksp",
+    "name": "Chande Kroll Stop",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "cksp.md"
+  },
+  {
+    "id": "ta.cmf",
+    "name": "Chaikin Money Flow",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "cmf.md"
+  },
+  {
+    "id": "ta.cmo",
+    "name": "Chande Momentum Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "cmo.md"
+  },
+  {
+    "id": "ta.coppock",
+    "name": "Coppock Curve",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "coppock.md"
+  },
+  {
+    "id": "ta.correl",
+    "name": "Rolling correlation",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "correl.md"
+  },
+  {
+    "id": "ta.cpr",
+    "name": "Central Pivot Range",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "cpr.md"
+  },
+  {
+    "id": "ta.cross",
+    "name": "Bidirectional crossover series",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "cross.md"
+  },
+  {
+    "id": "ta.crossover",
+    "name": "Crossover series",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "crossover.md"
+  },
+  {
+    "id": "ta.crossunder",
+    "name": "Crossunder series",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "crossunder.md"
+  },
+  {
+    "id": "ta.crsi",
+    "name": "Connors RSI",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "crsi.md"
+  },
+  {
+    "id": "ta.cti",
+    "name": "Correlation Trend Indicator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "cti.md"
+  },
+  {
+    "id": "ta.cum",
+    "name": "Cumulative sum",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "cum.md"
+  },
+  {
+    "id": "ta.cvi",
+    "name": "Chaikin Volatility",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "cvi.md"
+  },
+  {
+    "id": "ta.decay",
+    "name": "Signal decay",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "decay.md"
+  },
+  {
+    "id": "ta.decreasing",
+    "name": "Decreasing test",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "decreasing.md"
+  },
+  {
+    "id": "ta.dema",
+    "name": "Double Exponential Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "dema.md"
+  },
+  {
+    "id": "ta.dm",
+    "name": "Directional movement",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "dm.md"
+  },
+  {
+    "id": "ta.donchian",
+    "name": "Donchian Channel",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "donchian.md"
+  },
+  {
+    "id": "ta.dpo",
+    "name": "Detrended Price Oscillator",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "dpo.md"
+  },
+  {
+    "id": "ta.drawdown",
+    "name": "Drawdown series",
+    "category": "Returns and drawdowns",
+    "aliases": [],
+    "status": "Available",
+    "href": "drawdown.md"
+  },
+  {
+    "id": "ta.dsp",
+    "name": "Detrended synthetic price",
+    "category": "Cycles",
+    "aliases": [],
+    "status": "Available",
+    "href": "dsp.md"
+  },
+  {
+    "id": "ta.dx",
+    "name": "Directional Index",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "dx.md"
+  },
+  {
+    "id": "ta.ebsw",
+    "name": "Even Better Sine Wave",
+    "category": "Cycles",
+    "aliases": [],
+    "status": "Available",
+    "href": "ebsw.md"
+  },
+  {
+    "id": "ta.edecay",
+    "name": "Exponential decay",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "edecay.md"
+  },
+  {
+    "id": "ta.efi",
+    "name": "Elder Force Index",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "efi.md"
+  },
+  {
+    "id": "ta.ema",
+    "name": "Exponential Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "ema.md"
+  },
+  {
+    "id": "ta.emv",
+    "name": "Raw Ease of Movement",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "emv.md"
+  },
+  {
+    "id": "ta.entropy",
+    "name": "Rolling entropy",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "entropy.md"
+  },
+  {
+    "id": "ta.eom",
+    "name": "Smoothed Ease of Movement",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "eom.md"
+  },
+  {
+    "id": "ta.er",
+    "name": "Efficiency ratio",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "er.md"
+  },
+  {
+    "id": "ta.eri",
+    "name": "Elder Ray Index",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "eri.md"
+  },
+  {
+    "id": "ta.falling",
+    "name": "Below preceding window test",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "falling.md"
+  },
+  {
+    "id": "ta.fisher",
+    "name": "Fisher Transform",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "fisher.md"
+  },
+  {
+    "id": "ta.fosc",
+    "name": "Forecast Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "fosc.md"
+  },
+  {
+    "id": "ta.frama",
+    "name": "Fractal Adaptive Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "frama.md"
+  },
+  {
+    "id": "ta.fwma",
+    "name": "Fibonacci Weighted Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "fwma.md"
+  },
+  {
+    "id": "ta.gator",
+    "name": "Gator Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "gator.md"
+  },
+  {
+    "id": "ta.ha",
+    "name": "Heikin-Ashi",
+    "category": "Candles and patterns",
+    "aliases": [],
+    "status": "Available",
+    "href": "ha.md"
+  },
+  {
+    "id": "ta.highest",
+    "name": "Window highest value",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "highest.md"
+  },
+  {
+    "id": "ta.highestbars",
+    "name": "Highest-value position",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "highestbars.md"
+  },
+  {
+    "id": "ta.hilo",
+    "name": "Gann High Low Activator",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "hilo.md"
+  },
+  {
+    "id": "ta.hl2",
+    "name": "High-low midpoint",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "hl2.md"
+  },
+  {
+    "id": "ta.hlc3",
+    "name": "Typical price",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "hlc3.md"
+  },
+  {
+    "id": "ta.hma",
+    "name": "Hull Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "hma.md"
+  },
+  {
+    "id": "ta.ht_dcperiod",
+    "name": "Hilbert dominant cycle period",
+    "category": "Cycles",
+    "aliases": [],
+    "status": "Available",
+    "href": "ht_dcperiod.md"
+  },
+  {
+    "id": "ta.ht_dcphase",
+    "name": "Hilbert dominant cycle phase",
+    "category": "Cycles",
+    "aliases": [],
+    "status": "Available",
+    "href": "ht_dcphase.md"
+  },
+  {
+    "id": "ta.ht_phasor",
+    "name": "Hilbert phasor",
+    "category": "Cycles",
+    "aliases": [],
+    "status": "Available",
+    "href": "ht_phasor.md"
+  },
+  {
+    "id": "ta.ht_sine",
+    "name": "Hilbert sine wave",
+    "category": "Cycles",
+    "aliases": [],
+    "status": "Available",
+    "href": "ht_sine.md"
+  },
+  {
+    "id": "ta.ht_trendline",
+    "name": "Hilbert trendline",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "ht_trendline.md"
+  },
+  {
+    "id": "ta.ht_trendmode",
+    "name": "Hilbert trend mode",
+    "category": "Cycles",
+    "aliases": [],
+    "status": "Available",
+    "href": "ht_trendmode.md"
+  },
+  {
+    "id": "ta.hvol",
+    "name": "Historical volatility",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "hvol.md"
+  },
+  {
+    "id": "ta.hwc",
+    "name": "Holt-Winters Channel",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "hwc.md"
+  },
+  {
+    "id": "ta.hwma",
+    "name": "Holt-Winters Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "hwma.md"
+  },
+  {
+    "id": "ta.ibs",
+    "name": "Internal Bar Strength",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "ibs.md"
+  },
+  {
+    "id": "ta.ichimoku",
+    "name": "Ichimoku",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "ichimoku.md"
+  },
+  {
+    "id": "ta.iii",
+    "name": "Intraday Intensity Index",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "iii.md"
+  },
+  {
+    "id": "ta.increasing",
+    "name": "Increasing test",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "increasing.md"
+  },
+  {
+    "id": "ta.inertia",
+    "name": "Inertia",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "inertia.md"
+  },
+  {
+    "id": "ta.jma",
+    "name": "Jurik-style Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "jma.md"
+  },
+  {
+    "id": "ta.kama",
+    "name": "Kaufman Adaptive Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "kama.md"
+  },
+  {
+    "id": "ta.kc",
+    "name": "Keltner Channel",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "kc.md"
+  },
+  {
+    "id": "ta.kdj",
+    "name": "KDJ stochastic indicator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "kdj.md"
+  },
+  {
+    "id": "ta.kst",
+    "name": "Know Sure Thing",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "kst.md"
+  },
+  {
+    "id": "ta.kurtosis",
+    "name": "Rolling kurtosis",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "kurtosis.md"
+  },
+  {
+    "id": "ta.kvo",
+    "name": "Klinger Volume Oscillator",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "kvo.md"
+  },
+  {
+    "id": "ta.linreg",
+    "name": "Linear regression value",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "linreg.md"
+  },
+  {
+    "id": "ta.linregangle",
+    "name": "Linear regression angle",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "linregangle.md"
+  },
+  {
+    "id": "ta.linregintercept",
+    "name": "Linear regression intercept",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "linregintercept.md"
+  },
+  {
+    "id": "ta.linregslope",
+    "name": "Linear regression slope",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "linregslope.md"
+  },
+  {
+    "id": "ta.log_return",
+    "name": "Log return",
+    "category": "Returns and drawdowns",
+    "aliases": [],
+    "status": "Available",
+    "href": "log_return.md"
+  },
+  {
+    "id": "ta.long_run",
+    "name": "Long trend phase",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "long_run.md"
+  },
+  {
+    "id": "ta.lowest",
+    "name": "Window lowest value",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "lowest.md"
+  },
+  {
+    "id": "ta.lowestbars",
+    "name": "Lowest-value position",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "lowestbars.md"
+  },
+  {
+    "id": "ta.lrsi",
+    "name": "Laguerre RSI",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "lrsi.md"
+  },
+  {
+    "id": "ta.ma",
+    "name": "Selectable moving average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "ma.md"
+  },
+  {
+    "id": "ta.ma_envelopes",
+    "name": "Moving-average envelopes",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "ma_envelopes.md"
+  },
+  {
+    "id": "ta.macd",
+    "name": "Moving Average Convergence Divergence",
+    "category": "Momentum",
+    "aliases": [
+      "line"
+    ],
+    "status": "Available",
+    "href": "macd.md"
+  },
+  {
+    "id": "ta.macdext",
+    "name": "Extended MACD",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "macdext.md"
+  },
+  {
+    "id": "ta.macdfix",
+    "name": "Fixed-period MACD",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "macdfix.md"
+  },
+  {
+    "id": "ta.mad",
+    "name": "Mean Absolute Deviation",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "mad.md"
+  },
+  {
+    "id": "ta.mama",
+    "name": "Mesa Adaptive Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "mama.md"
+  },
+  {
+    "id": "ta.marketfi",
+    "name": "Market Facilitation Index",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "marketfi.md"
+  },
+  {
+    "id": "ta.massi",
+    "name": "Mass Index",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "massi.md"
+  },
+  {
+    "id": "ta.mavp",
+    "name": "Variable-period Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "mavp.md"
+  },
+  {
+    "id": "ta.mcgd",
+    "name": "McGinley Dynamic",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "mcgd.md"
+  },
+  {
+    "id": "ta.md",
+    "name": "Mean Deviation",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "md.md"
+  },
+  {
+    "id": "ta.median",
+    "name": "Rolling median",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "median.md"
+  },
+  {
+    "id": "ta.medprice",
+    "name": "Median price",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "medprice.md"
+  },
+  {
+    "id": "ta.mfi",
+    "name": "Money Flow Index",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "mfi.md"
+  },
+  {
+    "id": "ta.midpoint",
+    "name": "Window midpoint",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "midpoint.md"
+  },
+  {
+    "id": "ta.midprice",
+    "name": "Window high-low midpoint",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "midprice.md"
+  },
+  {
+    "id": "ta.minus_dm",
+    "name": "Negative directional movement",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "minus_dm.md"
+  },
+  {
+    "id": "ta.mmar",
+    "name": "Madrid moving-average ribbon",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "mmar.md"
+  },
+  {
+    "id": "ta.mode",
+    "name": "Mode of finite observations",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "mode.md"
+  },
+  {
+    "id": "ta.mom",
+    "name": "Momentum difference",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "mom.md"
+  },
+  {
+    "id": "ta.msw",
+    "name": "Mesa Sine Wave",
+    "category": "Cycles",
+    "aliases": [],
+    "status": "Available",
+    "href": "msw.md"
+  },
+  {
+    "id": "ta.natr",
+    "name": "Normalized Average True Range",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "natr.md"
+  },
+  {
+    "id": "ta.nvi",
+    "name": "Negative Volume Index",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "nvi.md"
+  },
+  {
+    "id": "ta.obv",
+    "name": "On-Balance Volume",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "obv.md"
+  },
+  {
+    "id": "ta.ohlc4",
+    "name": "OHLC average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "ohlc4.md"
+  },
+  {
+    "id": "ta.pdist",
+    "name": "Price distance",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "pdist.md"
+  },
+  {
+    "id": "ta.percent_return",
+    "name": "Fractional return",
+    "category": "Returns and drawdowns",
+    "aliases": [],
+    "status": "Available",
+    "href": "percent_return.md"
+  },
+  {
+    "id": "ta.percentile_linear_interpolation",
+    "name": "Interpolated percentile",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "percentile_linear_interpolation.md"
+  },
+  {
+    "id": "ta.percentile_nearest_rank",
+    "name": "Nearest-rank percentile",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "percentile_nearest_rank.md"
+  },
+  {
+    "id": "ta.percentrank",
+    "name": "Percentile rank",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "percentrank.md"
+  },
+  {
+    "id": "ta.pgo",
+    "name": "Pretty Good Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "pgo.md"
+  },
+  {
+    "id": "ta.pivot_points",
+    "name": "Confirmed period pivots",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "pivot_points.md"
+  },
+  {
+    "id": "ta.pivothigh",
+    "name": "Confirmed pivot high",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "pivothigh.md"
+  },
+  {
+    "id": "ta.pivotlow",
+    "name": "Confirmed pivot low",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "pivotlow.md"
+  },
+  {
+    "id": "ta.plus_dm",
+    "name": "Positive directional movement",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "plus_dm.md"
+  },
+  {
+    "id": "ta.pmax",
+    "name": "Price Maximizer stop",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "pmax.md"
+  },
+  {
+    "id": "ta.pmo",
+    "name": "Price Momentum Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "pmo.md"
+  },
+  {
+    "id": "ta.po",
+    "name": "Projection Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "po.md"
+  },
+  {
+    "id": "ta.ppo",
+    "name": "Percentage Price Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "ppo.md"
+  },
+  {
+    "id": "ta.psar",
+    "name": "Parabolic SAR",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "psar.md"
+  },
+  {
+    "id": "ta.psl",
+    "name": "Psychological Line",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "psl.md"
+  },
+  {
+    "id": "ta.pvi",
+    "name": "Positive Volume Index",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "pvi.md"
+  },
+  {
+    "id": "ta.pvo",
+    "name": "Percentage Volume Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "pvo.md"
+  },
+  {
+    "id": "ta.pvol",
+    "name": "Price-volume product",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "pvol.md"
+  },
+  {
+    "id": "ta.pvr",
+    "name": "Price Volume Rank",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "pvr.md"
+  },
+  {
+    "id": "ta.pvt",
+    "name": "Price Volume Trend",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "pvt.md"
+  },
+  {
+    "id": "ta.pwma",
+    "name": "Pascal Weighted Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "pwma.md"
+  },
+  {
+    "id": "ta.qqe",
+    "name": "Quantitative Qualitative Estimation",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "qqe.md"
+  },
+  {
+    "id": "ta.qstick",
+    "name": "Qstick",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "qstick.md"
+  },
+  {
+    "id": "ta.quantile",
+    "name": "Rolling quantile",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "quantile.md"
+  },
+  {
+    "id": "ta.rainbow",
+    "name": "Rainbow moving-average ribbon",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "rainbow.md"
+  },
+  {
+    "id": "ta.range",
+    "name": "Window range",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "range.md"
+  },
+  {
+    "id": "ta.rci",
+    "name": "Rank Correlation Index",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "rci.md"
+  },
+  {
+    "id": "ta.rising",
+    "name": "Above preceding window test",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "rising.md"
+  },
+  {
+    "id": "ta.rma",
+    "name": "Wilder Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "rma.md"
+  },
+  {
+    "id": "ta.rmi",
+    "name": "Relative Momentum Index",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "rmi.md"
+  },
+  {
+    "id": "ta.roc",
+    "name": "Percentage rate of change",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "roc.md"
+  },
+  {
+    "id": "ta.rocp",
+    "name": "Fractional rate of change",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "rocp.md"
+  },
+  {
+    "id": "ta.rocr",
+    "name": "Price ratio",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "rocr.md"
+  },
+  {
+    "id": "ta.rocr100",
+    "name": "Price ratio on a percentage scale",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "rocr100.md"
+  },
+  {
+    "id": "ta.rolling_count",
+    "name": "Condition count",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "rolling_count.md"
+  },
+  {
+    "id": "ta.rolling_sum",
+    "name": "Rolling sum",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "rolling_sum.md"
+  },
+  {
+    "id": "ta.rsi",
+    "name": "Relative Strength Index",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "rsi.md"
+  },
+  {
+    "id": "ta.rsx",
+    "name": "Smoothed relative strength",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "rsx.md"
+  },
+  {
+    "id": "ta.running_max",
+    "name": "Running maximum",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "running_max.md"
+  },
+  {
+    "id": "ta.running_min",
+    "name": "Running minimum",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "running_min.md"
+  },
+  {
+    "id": "ta.rvgi",
+    "name": "Relative Vigor Index",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "rvgi.md"
+  },
+  {
+    "id": "ta.rvi",
+    "name": "Relative Volatility Index",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "rvi.md"
+  },
+  {
+    "id": "ta.rvol",
+    "name": "Relative volume",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "rvol.md"
+  },
+  {
+    "id": "ta.sarext",
+    "name": "Extended Parabolic SAR",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "sarext.md"
+  },
+  {
+    "id": "ta.shift",
+    "name": "Historical shift",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "shift.md"
+  },
+  {
+    "id": "ta.short_run",
+    "name": "Short trend phase",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "short_run.md"
+  },
+  {
+    "id": "ta.sinwma",
+    "name": "Sine Weighted Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "sinwma.md"
+  },
+  {
+    "id": "ta.skew",
+    "name": "Rolling skewness",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "skew.md"
+  },
+  {
+    "id": "ta.slope",
+    "name": "Change slope",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "slope.md"
+  },
+  {
+    "id": "ta.sma",
+    "name": "Simple Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "sma.md"
+  },
+  {
+    "id": "ta.smc_sweep",
+    "name": "Liquidity sweep",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "smc_sweep.md"
+  },
+  {
+    "id": "ta.smi",
+    "name": "SMI Ergodic",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "smi.md"
+  },
+  {
+    "id": "ta.smi_stochastic",
+    "name": "Stochastic Momentum Index",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "smi_stochastic.md"
+  },
+  {
+    "id": "ta.squeeze",
+    "name": "Squeeze",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "squeeze.md"
+  },
+  {
+    "id": "ta.squeeze_pro",
+    "name": "Multilevel Squeeze",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "squeeze_pro.md"
+  },
+  {
+    "id": "ta.ssf",
+    "name": "Super Smoother Filter",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "ssf.md"
+  },
+  {
+    "id": "ta.starc",
+    "name": "STARC Bands",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "starc.md"
+  },
+  {
+    "id": "ta.stc",
+    "name": "Schaff Trend Cycle",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "stc.md"
+  },
+  {
+    "id": "ta.stderr",
+    "name": "Standard error of the mean",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "stderr.md"
+  },
+  {
+    "id": "ta.stdev",
+    "name": "Rolling standard deviation",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "stdev.md"
+  },
+  {
+    "id": "ta.stoch",
+    "name": "Stochastic Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "stoch.md"
+  },
+  {
+    "id": "ta.stochf",
+    "name": "Fast Stochastic Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "stochf.md"
+  },
+  {
+    "id": "ta.stochrsi",
+    "name": "Stochastic RSI",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "stochrsi.md"
+  },
+  {
+    "id": "ta.supertrend",
+    "name": "Supertrend",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "supertrend.md"
+  },
+  {
+    "id": "ta.swma",
+    "name": "Symmetric Weighted Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "swma.md"
+  },
+  {
+    "id": "ta.t3",
+    "name": "T3 Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "t3.md"
+  },
+  {
+    "id": "ta.td_seq",
+    "name": "TD Sequential count",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "td_seq.md"
+  },
+  {
+    "id": "ta.tema",
+    "name": "Triple Exponential Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "tema.md"
+  },
+  {
+    "id": "ta.thermo",
+    "name": "Elder Thermometer",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "thermo.md"
+  },
+  {
+    "id": "ta.tos_stdevall",
+    "name": "Full-range standard deviation reference",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Research only",
+    "href": "tos_stdevall.md"
+  },
+  {
+    "id": "ta.trima",
+    "name": "Triangular Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "trima.md"
+  },
+  {
+    "id": "ta.trix",
+    "name": "Triple-smoothed rate of change",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "trix.md"
+  },
+  {
+    "id": "ta.trixh",
+    "name": "Triple-smoothed histogram",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "trixh.md"
+  },
+  {
+    "id": "ta.true_range",
+    "name": "True Range",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "true_range.md"
+  },
+  {
+    "id": "ta.tsf",
+    "name": "Time Series Forecast",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "tsf.md"
+  },
+  {
+    "id": "ta.tsi",
+    "name": "True Strength Index",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "tsi.md"
+  },
+  {
+    "id": "ta.tsignals",
+    "name": "Trend events",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "tsignals.md"
+  },
+  {
+    "id": "ta.ttm_trend",
+    "name": "TTM Trend",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "ttm_trend.md"
+  },
+  {
+    "id": "ta.typprice",
+    "name": "Typical price",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "typprice.md"
+  },
+  {
+    "id": "ta.ui",
+    "name": "Ulcer Index",
+    "category": "Volatility",
+    "aliases": [],
+    "status": "Available",
+    "href": "ui.md"
+  },
+  {
+    "id": "ta.uo",
+    "name": "Ultimate Oscillator",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "uo.md"
+  },
+  {
+    "id": "ta.valuewhen",
+    "name": "Condition-event value",
+    "category": "Series utilities",
+    "aliases": [],
+    "status": "Available",
+    "href": "valuewhen.md"
+  },
+  {
+    "id": "ta.variance",
+    "name": "Rolling variance",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "variance.md"
+  },
+  {
+    "id": "ta.vfi",
+    "name": "Volume Flow Indicator",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "vfi.md"
+  },
+  {
+    "id": "ta.vhf",
+    "name": "Vertical Horizontal Filter",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "vhf.md"
+  },
+  {
+    "id": "ta.vidya",
+    "name": "Variable Index Dynamic Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "vidya.md"
+  },
+  {
+    "id": "ta.volatility_stop",
+    "name": "Volatility trailing stop",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "volatility_stop.md"
+  },
+  {
+    "id": "ta.vortex",
+    "name": "Vortex Indicator",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "vortex.md"
+  },
+  {
+    "id": "ta.vosc",
+    "name": "Volume Oscillator",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "vosc.md"
+  },
+  {
+    "id": "ta.vp",
+    "name": "Volume Profile",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Not a bar-by-bar series",
+    "href": "vp.md"
+  },
+  {
+    "id": "ta.vwap",
+    "name": "Volume Weighted Average Price",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "vwap.md"
+  },
+  {
+    "id": "ta.vwma",
+    "name": "Volume Weighted Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "vwma.md"
+  },
+  {
+    "id": "ta.vwmacd",
+    "name": "Volume-weighted MACD",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "vwmacd.md"
+  },
+  {
+    "id": "ta.wad",
+    "name": "Williams Accumulation/Distribution",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "wad.md"
+  },
+  {
+    "id": "ta.wavetrend",
+    "name": "WaveTrend",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "wavetrend.md"
+  },
+  {
+    "id": "ta.wcp",
+    "name": "Weighted Close Price",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "wcp.md"
+  },
+  {
+    "id": "ta.willr",
+    "name": "Williams Percent Range",
+    "category": "Momentum",
+    "aliases": [],
+    "status": "Available",
+    "href": "willr.md"
+  },
+  {
+    "id": "ta.wma",
+    "name": "Linear Weighted Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "wma.md"
+  },
+  {
+    "id": "ta.wvad",
+    "name": "Williams Variable Accumulation/Distribution",
+    "category": "Volume",
+    "aliases": [],
+    "status": "Available",
+    "href": "wvad.md"
+  },
+  {
+    "id": "ta.xsignals",
+    "name": "Threshold-crossing events",
+    "category": "Trend",
+    "aliases": [],
+    "status": "Available",
+    "href": "xsignals.md"
+  },
+  {
+    "id": "ta.zlma",
+    "name": "Zero-lag Moving Average",
+    "category": "Moving averages and prices",
+    "aliases": [],
+    "status": "Available",
+    "href": "zlma.md"
+  },
+  {
+    "id": "ta.zscore",
+    "name": "Rolling z-score",
+    "category": "Statistics",
+    "aliases": [],
+    "status": "Available",
+    "href": "zscore.md"
+  }
+]

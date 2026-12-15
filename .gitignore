@@ -1,0 +1,20 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.verification/
+.pytest_cache/
+.ruff_cache/
+.coverage*
+!.coveragerc
+htmlcov/
+dist/
+build/
+*.egg-info/
+node_modules/
+*.tsbuildinfo
+/studio/src/openbacktesting_studio/web/
+.openbacktesting/
+/studio/web/public/chart-provenance.json
+/studio/web/public/lightweight-charts-*.txt

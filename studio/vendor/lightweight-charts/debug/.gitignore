@@ -1,0 +1,13 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+*
+
+!default/
+!.gitignore
+!.npmrc
+!README.md
+!default/.global.json
+!default/.local.json
+!default/index.html
+!default/index.ts
+!default/tsconfig.json
+!package.json

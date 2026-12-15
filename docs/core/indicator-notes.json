@@ -1,0 +1,1722 @@
+{
+  "ta.cdl_doji": {
+    "name": "Doji",
+    "summary": "Compare the body with the preceding window's range to identify small-bodied candles; a positive value denotes a doji, not a bullish signal.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cdl_doji"
+  },
+  "ta.cdl_inside": {
+    "name": "Inside bar",
+    "summary": "Identify candles whose high-low range lies inside the previous bar; the score sign denotes the current candle's direction.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cdl_inside"
+  },
+  "ta.cdl_pattern": {
+    "name": "Pattern dispatcher",
+    "summary": "Batch candlestick-pattern dispatch is not available; use the individually reviewed cdl_ entries in the catalog."
+  },
+  "ta.cdl_z": {
+    "name": "Candle z-score",
+    "summary": "Standardize open, high, low, and close separately to measure each price's deviation from its rolling mean.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "open"
+  },
+  "ta.ha": {
+    "name": "Heikin-Ashi",
+    "summary": "Transform OHLC into smoothed candles; the outputs are not original traded prices.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "open"
+  },
+  "ta.dsp": {
+    "name": "Detrended synthetic price",
+    "summary": "Remove the price trend component to examine the remaining cyclical fluctuations.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "dsp"
+  },
+  "ta.ebsw": {
+    "name": "Even Better Sine Wave",
+    "summary": "Use a filtered waveform to examine cycle states; the output oscillates within a bounded range.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ebsw"
+  },
+  "ta.ht_dcperiod": {
+    "name": "Hilbert dominant cycle period",
+    "summary": "Estimate the length of the dominant price cycle to examine changes in its period.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ht_dcperiod"
+  },
+  "ta.ht_dcphase": {
+    "name": "Hilbert dominant cycle phase",
+    "summary": "Estimate the dominant cycle phase for cycle analysis.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ht_dcphase"
+  },
+  "ta.ht_phasor": {
+    "name": "Hilbert phasor",
+    "summary": "Provide in-phase and quadrature components to describe cycle phase relationships.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "inphase"
+  },
+  "ta.ht_sine": {
+    "name": "Hilbert sine wave",
+    "summary": "Output sine and leading-sine components to compare cycle phases.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "sine"
+  },
+  "ta.ht_trendmode": {
+    "name": "Hilbert trend mode",
+    "summary": "Distinguish trend and cycle market regimes using a state value.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ht_trendmode"
+  },
+  "ta.msw": {
+    "name": "Mesa Sine Wave",
+    "summary": "Estimate phase over the recent window and generate sine and leading-sine components; period must exceed one.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "sine"
+  },
+  "ta.ao": {
+    "name": "Awesome Oscillator",
+    "summary": "Compare fast and slow averages of the midpoint price to examine momentum direction and changes.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ao"
+  },
+  "ta.apo": {
+    "name": "Absolute Price Oscillator",
+    "summary": "Compute the absolute difference between fast and slow moving averages, retaining the price scale.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "apo"
+  },
+  "ta.bias": {
+    "name": "Bias",
+    "summary": "Measure the proportional deviation of price from its moving average.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "bias"
+  },
+  "ta.bop": {
+    "name": "Balance of Power",
+    "summary": "Describe the current candle's price pressure through the relationship between the open-close difference and high-low range.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "bop"
+  },
+  "ta.brar": {
+    "name": "BRAR sentiment indicators",
+    "summary": "Measure upward and downward pressure relative to the open and previous close separately.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ar"
+  },
+  "ta.cci": {
+    "name": "Commodity Channel Index",
+    "summary": "Standardize price deviation by mean deviation to measure the distance from the mean.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cci"
+  },
+  "ta.cfo": {
+    "name": "Chande Forecast Oscillator",
+    "summary": "Compare actual price with the regression forecast to examine forecast deviation.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cfo"
+  },
+  "ta.cg": {
+    "name": "Center of Gravity Oscillator",
+    "summary": "Use the weighted center of gravity of window prices to describe turning patterns.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cg"
+  },
+  "ta.cmo": {
+    "name": "Chande Momentum Oscillator",
+    "summary": "Compare gains and losses within the window to measure net momentum.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cmo"
+  },
+  "ta.coppock": {
+    "name": "Coppock Curve",
+    "summary": "Smooth a combination of rates of change at different periods to examine longer-term momentum.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "coppock"
+  },
+  "ta.cti": {
+    "name": "Correlation Trend Indicator",
+    "summary": "Measure how closely window prices follow a linear trend.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cti"
+  },
+  "ta.dm": {
+    "name": "Directional movement",
+    "summary": "Compute positive and negative directional movement separately; read the two channels individually.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "positive"
+  },
+  "ta.er": {
+    "name": "Efficiency ratio",
+    "summary": "Compare net change with cumulative movement to examine directionality and noise along the path.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "er"
+  },
+  "ta.eri": {
+    "name": "Elder Ray Index",
+    "summary": "Compute high and low distances from a moving average to represent bull and bear power separately.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "bull_power"
+  },
+  "ta.fisher": {
+    "name": "Fisher Transform",
+    "summary": "Transform normalized prices and provide a main line and signal line.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "fisher"
+  },
+  "ta.fosc": {
+    "name": "Forecast Oscillator",
+    "summary": "Compute the relative difference between the actual close and the one-step-ahead regression forecast.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "fosc"
+  },
+  "ta.inertia": {
+    "name": "Inertia",
+    "summary": "Apply linear-regression smoothing to the relative volatility index RVI to examine slower changes.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "inertia"
+  },
+  "ta.kdj": {
+    "name": "KDJ stochastic indicator",
+    "summary": "Form K, D, and derived J lines from the stochastic position and smoothed values.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "k"
+  },
+  "ta.kst": {
+    "name": "Know Sure Thing",
+    "summary": "Combine and smooth rates of change at different periods, providing a main line and signal line.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "kst"
+  },
+  "ta.lrsi": {
+    "name": "Laguerre RSI",
+    "summary": "Construct a relative-strength series with Laguerre filtering; parameters control smoothing.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "lrsi"
+  },
+  "ta.macd": {
+    "name": "Moving Average Convergence Divergence",
+    "summary": "The fast-minus-slow EMA difference forms the main line; the signal smooths that line, and the histogram is their difference.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "histogram"
+  },
+  "ta.macdext": {
+    "name": "Extended MACD",
+    "summary": "Allow different moving-average types for the fast, slow, and signal lines.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "macd"
+  },
+  "ta.macdfix": {
+    "name": "Fixed-period MACD",
+    "summary": "Fix the fast and slow periods at 12 and 26; only the signal period is adjustable.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "macd"
+  },
+  "ta.mom": {
+    "name": "Momentum difference",
+    "summary": "Compute the difference between current price and the historical price at the specified interval.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "mom"
+  },
+  "ta.pgo": {
+    "name": "Pretty Good Oscillator",
+    "summary": "Measure the distance from price to its simple moving average in units of average true range.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "pgo"
+  },
+  "ta.po": {
+    "name": "Projection Oscillator",
+    "summary": "Measure price deviation from a linear-regression trend.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "po"
+  },
+  "ta.ppo": {
+    "name": "Percentage Price Oscillator",
+    "summary": "Normalize the fast-minus-slow moving-average difference as a percentage and provide signal and histogram values.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ppo"
+  },
+  "ta.psl": {
+    "name": "Psychological Line",
+    "summary": "Count the fraction of rising periods within the window to examine how frequently gains occur.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "psl"
+  },
+  "ta.pvo": {
+    "name": "Percentage Volume Oscillator",
+    "summary": "Compare fast and slow volume moving averages, providing main, signal, and histogram channels.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "pvo"
+  },
+  "ta.qqe": {
+    "name": "Quantitative Qualitative Estimation",
+    "summary": "Construct dynamic bands and directional states from smoothed RSI; the long and short bands have sparse outputs.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "qqe"
+  },
+  "ta.roc": {
+    "name": "Percentage rate of change",
+    "summary": "Compute price change over the specified interval and express it as a percentage.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "roc"
+  },
+  "ta.rocp": {
+    "name": "Fractional rate of change",
+    "summary": "Compute the proportional price change without multiplying by one hundred.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "rocp"
+  },
+  "ta.rocr": {
+    "name": "Price ratio",
+    "summary": "Compute the ratio of current price to the specified historical price; one denotes no change.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "rocr"
+  },
+  "ta.rocr100": {
+    "name": "Price ratio on a percentage scale",
+    "summary": "Multiply the price ratio by one hundred; one hundred denotes no change.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "rocr100"
+  },
+  "ta.rsi": {
+    "name": "Relative Strength Index",
+    "summary": "Compare smoothed gains and losses to examine price momentum.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "rsi"
+  },
+  "ta.rsx": {
+    "name": "Smoothed relative strength",
+    "summary": "Use multistage smoothing to form a relative-strength series; the algorithm differs from ordinary RSI.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "rsx"
+  },
+  "ta.rvgi": {
+    "name": "Relative Vigor Index",
+    "summary": "Compare open-close changes with high-low ranges, providing main, signal, and difference channels.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "histogram"
+  },
+  "ta.slope": {
+    "name": "Change slope",
+    "summary": "Compute the slope over the specified interval, optionally expressed as an angle.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "slope"
+  },
+  "ta.smc_sweep": {
+    "name": "Liquidity sweep",
+    "summary": "Identify rejection patterns after crossing local high or low levels; this does not observe order-book liquidity.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "smc_sweep"
+  },
+  "ta.smi": {
+    "name": "SMI Ergodic",
+    "summary": "Form main, signal, and difference channels from doubly smoothed momentum; this differs from stochastic momentum SMI.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "smi"
+  },
+  "ta.squeeze": {
+    "name": "Squeeze",
+    "summary": "Compare Bollinger Bands with Keltner Channels and combine momentum with compression and release states.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "squeeze"
+  },
+  "ta.squeeze_pro": {
+    "name": "Multilevel Squeeze",
+    "summary": "Provide squeeze states and momentum for different channel widths; read state channels individually.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "squeeze"
+  },
+  "ta.stc": {
+    "name": "Schaff Trend Cycle",
+    "summary": "Apply successive stochastic normalization and smoothing to MACD to form cycle readings.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "stc"
+  },
+  "ta.stoch": {
+    "name": "Stochastic Oscillator",
+    "summary": "Measure the close's position within the recent high-low range, providing smoothed K and D lines.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "k"
+  },
+  "ta.stochf": {
+    "name": "Fast Stochastic Oscillator",
+    "summary": "Provide a less-smoothed stochastic K line and its D line.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "k"
+  },
+  "ta.stochrsi": {
+    "name": "Stochastic RSI",
+    "summary": "Normalize RSI within a window and provide K and D lines.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "k"
+  },
+  "ta.td_seq": {
+    "name": "TD Sequential count",
+    "summary": "Accumulate upward and downward sequence counts by comparing historical prices; no trading outcome is guaranteed.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "up"
+  },
+  "ta.trix": {
+    "name": "Triple-smoothed rate of change",
+    "summary": "Compute the rate of change after triple exponential smoothing and provide a signal line.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "trix"
+  },
+  "ta.trixh": {
+    "name": "Triple-smoothed histogram",
+    "summary": "Output the difference between TRIX and its signal line in addition to both lines.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "trix"
+  },
+  "ta.tsi": {
+    "name": "True Strength Index",
+    "summary": "Double-smooth momentum and absolute momentum, providing strength and signal values.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "tsi"
+  },
+  "ta.uo": {
+    "name": "Ultimate Oscillator",
+    "summary": "Combine buying-pressure-to-true-range relationships across multiple periods to examine momentum.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "uo"
+  },
+  "ta.vwmacd": {
+    "name": "Volume-weighted MACD",
+    "summary": "Replace ordinary fast and slow averages with volume-weighted averages, outputting main, signal, and histogram channels.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "macd"
+  },
+  "ta.willr": {
+    "name": "Williams Percent Range",
+    "summary": "Measure the close's position relative to the window's highest and lowest prices.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "willr"
+  },
+  "ta.alma": {
+    "name": "Arnaud Legoux Moving Average",
+    "summary": "Smooth price with an offsettable Gaussian weight distribution to control smoothing and response. floor=True rounds the weight center down and normalizes stably; the fixed backend weight direction is retained, without promising numerical parity with Pine.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "alma"
+  },
+  "ta.avgprice": {
+    "name": "Average OHLC price",
+    "summary": "Compute the arithmetic mean of open, high, low, and close.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "avgprice"
+  },
+  "ta.dema": {
+    "name": "Double Exponential Moving Average",
+    "summary": "Combine first- and second-level EMAs to reduce lag introduced by ordinary smoothing.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "dema"
+  },
+  "ta.ema": {
+    "name": "Exponential Moving Average",
+    "summary": "Give recent prices greater weight to smooth price and examine trends; the default seed is a simple average.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ema"
+  },
+  "ta.fwma": {
+    "name": "Fibonacci Weighted Moving Average",
+    "summary": "Smooth window prices using Fibonacci weights.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "fwma"
+  },
+  "ta.hilo": {
+    "name": "Gann High Low Activator",
+    "summary": "Combine high and low moving averages to form levels and direction outputs that switch with the trend.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "hilo"
+  },
+  "ta.hl2": {
+    "name": "High-low midpoint",
+    "summary": "Compute the mean of high and low.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "hl2"
+  },
+  "ta.hlc3": {
+    "name": "Typical price",
+    "summary": "Compute the mean of high, low, and close.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "hlc3"
+  },
+  "ta.hma": {
+    "name": "Hull Moving Average",
+    "summary": "Combine weighted averages of different window lengths to smooth price and reduce lag.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "hma"
+  },
+  "ta.ht_trendline": {
+    "name": "Hilbert trendline",
+    "summary": "Use cycle estimation to form a smoothed trendline.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ht_trendline"
+  },
+  "ta.hwma": {
+    "name": "Holt-Winters Moving Average",
+    "summary": "Smooth prices using recursively updated components such as level and trend.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "hwma"
+  },
+  "ta.ichimoku": {
+    "name": "Ichimoku",
+    "summary": "Provide conversion, base, and same-index cloud lines; no future extension or lagging line is output.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "span_a"
+  },
+  "ta.jma": {
+    "name": "Jurik-style Moving Average",
+    "summary": "Examine price trends through adaptive smoothing; this implementation does not promise exact equivalence with other platforms.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "jma"
+  },
+  "ta.kama": {
+    "name": "Kaufman Adaptive Moving Average",
+    "summary": "Use the efficiency ratio to adjust smoothing speed and distinguish directional change from noise.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "kama"
+  },
+  "ta.linreg": {
+    "name": "Linear regression value",
+    "summary": "Fit a rolling linear trend and read its regression value. offset selects position length-1-offset on the current window's fitted line, permitting negative extrapolation; it does not shift the result series, and length=1 remains invalid.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "linreg"
+  },
+  "ta.linregangle": {
+    "name": "Linear regression angle",
+    "summary": "Convert the linear-regression slope to an angle.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "linregangle"
+  },
+  "ta.linregintercept": {
+    "name": "Linear regression intercept",
+    "summary": "Output the intercept of the rolling linear fit.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "linregintercept"
+  },
+  "ta.linregslope": {
+    "name": "Linear regression slope",
+    "summary": "Output the per-step slope of the rolling linear fit.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "linregslope"
+  },
+  "ta.ma": {
+    "name": "Selectable moving average",
+    "summary": "Compute a smoothed value using the specified moving-average type; available types are constrained by the parameter domain.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ma"
+  },
+  "ta.mama": {
+    "name": "Mesa Adaptive Moving Average",
+    "summary": "Adjust smoothing speed according to cycle-phase changes and provide a following moving average.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "mama"
+  },
+  "ta.mavp": {
+    "name": "Variable-period Moving Average",
+    "summary": "Use a caller-supplied per-bar periods series to vary the moving-average window within the permitted range.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "mavp"
+  },
+  "ta.mcgd": {
+    "name": "McGinley Dynamic",
+    "summary": "Adjust recursive smoothing according to the distance between price and the dynamic line.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "mcgd"
+  },
+  "ta.medprice": {
+    "name": "Median price",
+    "summary": "Compute the high-low mean for subsequent price transformations and smoothing.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "medprice"
+  },
+  "ta.midpoint": {
+    "name": "Window midpoint",
+    "summary": "Compute the midpoint of the maximum and minimum within a window of one input series.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "midpoint"
+  },
+  "ta.midprice": {
+    "name": "Window high-low midpoint",
+    "summary": "Compute the midpoint of the highest high and lowest low within the window.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "midprice"
+  },
+  "ta.mmar": {
+    "name": "Madrid moving-average ribbon",
+    "summary": "Compute moving averages at different periods simultaneously to examine their ordering and spacing.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ma1"
+  },
+  "ta.ohlc4": {
+    "name": "OHLC average",
+    "summary": "Compute the average of the four OHLC prices for use as a composite indicator input.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ohlc4"
+  },
+  "ta.pwma": {
+    "name": "Pascal Weighted Moving Average",
+    "summary": "Smooth the window using Pascal triangle weights.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "pwma"
+  },
+  "ta.rainbow": {
+    "name": "Rainbow moving-average ribbon",
+    "summary": "Repeatedly average the previous smoothing stage to output multiple moving-average layers.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ma1"
+  },
+  "ta.rma": {
+    "name": "Wilder Moving Average",
+    "summary": "Use a Wilder smoothing coefficient related to window length.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "rma"
+  },
+  "ta.sinwma": {
+    "name": "Sine Weighted Moving Average",
+    "summary": "Smooth window prices using sine weights.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "sinwma"
+  },
+  "ta.sma": {
+    "name": "Simple Moving Average",
+    "summary": "Compute the arithmetic mean of recent window prices with equal weight for each sample.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "sma"
+  },
+  "ta.ssf": {
+    "name": "Super Smoother Filter",
+    "summary": "Use recursive filtering with the specified pole count to reduce high-frequency price fluctuations.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ssf"
+  },
+  "ta.supertrend": {
+    "name": "Supertrend",
+    "summary": "Construct trend-following levels from average true range, providing direction and long/short levels.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "trend"
+  },
+  "ta.swma": {
+    "name": "Symmetric Weighted Moving Average",
+    "summary": "Smooth the series with symmetric triangular weights; window length is configurable.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "swma"
+  },
+  "ta.t3": {
+    "name": "T3 Moving Average",
+    "summary": "Combine multistage EMAs with a volume factor to form a smoothed trendline.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "t3"
+  },
+  "ta.tema": {
+    "name": "Triple Exponential Moving Average",
+    "summary": "Combine first-, second-, and third-level EMAs to reduce smoothing lag.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "tema"
+  },
+  "ta.trima": {
+    "name": "Triangular Moving Average",
+    "summary": "Smooth prices using triangular weights.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "trima"
+  },
+  "ta.tsf": {
+    "name": "Time Series Forecast",
+    "summary": "Compute a one-step-ahead forecast from window linear regression without reading future prices.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "tsf"
+  },
+  "ta.typprice": {
+    "name": "Typical price",
+    "summary": "Average high, low, and close into a single channel.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "typprice"
+  },
+  "ta.vidya": {
+    "name": "Variable Index Dynamic Average",
+    "summary": "Adjust the EMA smoothing coefficient using relative momentum.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "vidya"
+  },
+  "ta.vwap": {
+    "name": "Volume Weighted Average Price",
+    "summary": "Accumulate price and volume within groups defined by the datetime index; exchange sessions are not inferred automatically.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "vwap"
+  },
+  "ta.vwma": {
+    "name": "Volume Weighted Moving Average",
+    "summary": "Weight prices by volume within a rolling window.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "vwma"
+  },
+  "ta.wcp": {
+    "name": "Weighted Close Price",
+    "summary": "Compute the weighted average of high, low, and twice the close.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "wcp"
+  },
+  "ta.wma": {
+    "name": "Linear Weighted Moving Average",
+    "summary": "Apply linear weights to window prices.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "wma"
+  },
+  "ta.zlma": {
+    "name": "Zero-lag Moving Average",
+    "summary": "Apply lag compensation before smoothing to examine a faster-responding trend value.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "zlma"
+  },
+  "ta.drawdown": {
+    "name": "Drawdown series",
+    "summary": "Compute price drawdown relative to historical peaks, outputting channels at different scales.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "absolute"
+  },
+  "ta.log_return": {
+    "name": "Log return",
+    "summary": "Compute the logarithm of price ratios, optionally cumulatively.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "log_return"
+  },
+  "ta.percent_return": {
+    "name": "Fractional return",
+    "summary": "Compute relative price changes, optionally cumulatively; the output definition determines the precise scale.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "percent_return"
+  },
+  "ta.beta": {
+    "name": "Rolling beta",
+    "summary": "Compare joint changes of price and a benchmark series; the caller must supply a benchmark on the same calendar.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "beta"
+  },
+  "ta.correl": {
+    "name": "Rolling correlation",
+    "summary": "Measure linear correlation between two price series on the same calendar.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "correl"
+  },
+  "ta.entropy": {
+    "name": "Rolling entropy",
+    "summary": "Compute information content from the relative distribution within the window to examine distribution changes.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "entropy"
+  },
+  "ta.kurtosis": {
+    "name": "Rolling kurtosis",
+    "summary": "Measure tail and peak characteristics of the window distribution.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "kurtosis"
+  },
+  "ta.mad": {
+    "name": "Mean Absolute Deviation",
+    "summary": "Compute the mean absolute deviation of window samples from their mean.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "mad"
+  },
+  "ta.md": {
+    "name": "Mean Deviation",
+    "summary": "Compute the mean absolute deviation of window samples from their mean; the current implementation calls MAD.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "md"
+  },
+  "ta.median": {
+    "name": "Rolling median",
+    "summary": "Read the middle of the window distribution to reduce the influence of extreme values.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "median"
+  },
+  "ta.quantile": {
+    "name": "Rolling quantile",
+    "summary": "Read the window statistic at the quantile specified by the parameter.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "quantile"
+  },
+  "ta.skew": {
+    "name": "Rolling skewness",
+    "summary": "Measure asymmetry of the window distribution.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "skew"
+  },
+  "ta.stderr": {
+    "name": "Standard error of the mean",
+    "summary": "Estimate uncertainty of the mean using sample standard deviation and window length.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "stderr"
+  },
+  "ta.stdev": {
+    "name": "Rolling standard deviation",
+    "summary": "Measure dispersion of window prices; the parameter determines degrees of freedom.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "stdev"
+  },
+  "ta.tos_stdevall": {
+    "name": "Full-range standard deviation reference",
+    "summary": "A research entry dependent on full-range statistics; unavailable as a causal bar-by-bar indicator."
+  },
+  "ta.variance": {
+    "name": "Rolling variance",
+    "summary": "Compute window dispersion on a squared scale.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "variance"
+  },
+  "ta.zscore": {
+    "name": "Rolling z-score",
+    "summary": "Standardize price deviation using the mean and standard deviation.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "zscore"
+  },
+  "ta.adx": {
+    "name": "Average Directional Index",
+    "summary": "Smooth directional-movement strength and provide positive and negative direction channels; strength itself does not denote direction.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "adx"
+  },
+  "ta.adxr": {
+    "name": "Average Directional Index Rating",
+    "summary": "Combine current and lagged ADX to further smooth trend strength.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "adxr"
+  },
+  "ta.amat": {
+    "name": "Archer Moving Average Trend",
+    "summary": "Compare changes in fast and slow moving averages to output bullish and bearish trend states.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "long"
+  },
+  "ta.aroon": {
+    "name": "Aroon",
+    "summary": "Measure the time since recent highs and lows, outputting up, down, and difference channels.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "down"
+  },
+  "ta.chop": {
+    "name": "Choppiness Index",
+    "summary": "Combine cumulative true range with the price range to distinguish trending and ranging characteristics.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "chop"
+  },
+  "ta.cksp": {
+    "name": "Chande Kroll Stop",
+    "summary": "Form long and short reference stop levels from price extremes and volatility.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "long"
+  },
+  "ta.cpr": {
+    "name": "Central Pivot Range",
+    "summary": "Compute the pivot and support/resistance using only the previous input bar; no cross-timeframe aggregation is automatic.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "top"
+  },
+  "ta.decay": {
+    "name": "Signal decay",
+    "summary": "Propagate historical signals forward using the selected decay mode.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "decay"
+  },
+  "ta.decreasing": {
+    "name": "Decreasing test",
+    "summary": "Test whether input decreases over the specified period, optionally requiring consecutive decreases.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "decreasing"
+  },
+  "ta.dpo": {
+    "name": "Detrended Price Oscillator",
+    "summary": "Remove the moving-average trend; the current mode is fixed as non-centered and without lookahead.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "dpo"
+  },
+  "ta.dx": {
+    "name": "Directional Index",
+    "summary": "Compute trend strength from the relative difference between positive and negative directional movement.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "dx"
+  },
+  "ta.edecay": {
+    "name": "Exponential decay",
+    "summary": "Recursively decay historical series values while remaining constrained by the current input.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "edecay"
+  },
+  "ta.increasing": {
+    "name": "Increasing test",
+    "summary": "Test whether input increases over the specified period, optionally requiring consecutive increases.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "increasing"
+  },
+  "ta.long_run": {
+    "name": "Long trend phase",
+    "summary": "Identify bullish phases from rising and falling relationships of fast and slow series.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "long_run"
+  },
+  "ta.minus_dm": {
+    "name": "Negative directional movement",
+    "summary": "Smooth downward directional movement; it is not yet normalized into the negative directional index.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "minus_dm"
+  },
+  "ta.plus_dm": {
+    "name": "Positive directional movement",
+    "summary": "Smooth upward directional movement; it is not yet normalized into the positive directional index.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "plus_dm"
+  },
+  "ta.pmax": {
+    "name": "Price Maximizer stop",
+    "summary": "Combine moving averages and true range to generate dynamic trend reference levels.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "pmax"
+  },
+  "ta.psar": {
+    "name": "Parabolic SAR",
+    "summary": "Recursively track trends and reversals, providing long/short levels, acceleration factors, and reversal flags.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "long"
+  },
+  "ta.qstick": {
+    "name": "Qstick",
+    "summary": "Smooth the close-minus-open difference to examine the average candle-body direction.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "qstick"
+  },
+  "ta.sarext": {
+    "name": "Extended Parabolic SAR",
+    "summary": "Control acceleration parameters separately for long and short phases.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "sarext"
+  },
+  "ta.short_run": {
+    "name": "Short trend phase",
+    "summary": "Identify bearish phases from directional changes of fast and slow series.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "short_run"
+  },
+  "ta.tsignals": {
+    "name": "Trend events",
+    "summary": "Convert input trend states into trading changes, entry events, and exit events.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "trend"
+  },
+  "ta.ttm_trend": {
+    "name": "TTM Trend",
+    "summary": "Compare the close with recent average price levels to provide trend direction.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ttm_trend"
+  },
+  "ta.vhf": {
+    "name": "Vertical Horizontal Filter",
+    "summary": "Compare the price range with cumulative changes to examine concentration of directional movement.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "vhf"
+  },
+  "ta.vortex": {
+    "name": "Vortex Indicator",
+    "summary": "Measure positive and negative trend movement separately.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "positive"
+  },
+  "ta.xsignals": {
+    "name": "Threshold-crossing events",
+    "summary": "Convert input signal threshold crossings into trend, entry, and exit events.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "trend"
+  },
+  "ta.aberration": {
+    "name": "Aberration volatility channel",
+    "summary": "Construct upper and lower channels around smoothed prices and output true range.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "middle"
+  },
+  "ta.accbands": {
+    "name": "Acceleration Bands",
+    "summary": "Adjust upper and lower envelopes using the price range, then smooth them.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "lower"
+  },
+  "ta.atr": {
+    "name": "Average True Range",
+    "summary": "Smooth true ranges including gap effects to measure the scale of volatility.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "atr"
+  },
+  "ta.avolume": {
+    "name": "Annualized historical volatility",
+    "summary": "Scale the population standard deviation of log returns by a fixed annualization factor; this is not a volume indicator.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "avolume"
+  },
+  "ta.bbands": {
+    "name": "Bollinger Bands",
+    "summary": "Construct upper and lower bands around a moving average using standard deviation, providing bandwidth and relative position.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "lower"
+  },
+  "ta.ce": {
+    "name": "Chandelier Exit",
+    "summary": "Form long and short exit reference levels from price extremes and ATR.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "long"
+  },
+  "ta.cvi": {
+    "name": "Chaikin Volatility",
+    "summary": "Examine the rate of change of the smoothed high-low range.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cvi"
+  },
+  "ta.donchian": {
+    "name": "Donchian Channel",
+    "summary": "Read the rolling highest high and lowest low and provide the channel midpoint.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "lower"
+  },
+  "ta.hvol": {
+    "name": "Historical volatility",
+    "summary": "Compute annualized standard deviation of window log returns.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "hvol"
+  },
+  "ta.hwc": {
+    "name": "Holt-Winters Channel",
+    "summary": "Construct upper and lower channels around Holt-Winters smoothed values.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "middle"
+  },
+  "ta.kc": {
+    "name": "Keltner Channel",
+    "summary": "Construct channels around a moving average using price range or true range. use_true_range=False uses smoothed H-L ranges; it does not change the price moving average or ATR, and all parameters still follow the fixed backend.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "lower"
+  },
+  "ta.massi": {
+    "name": "Mass Index",
+    "summary": "Examine range expansion through a smoothed ratio of high-low ranges.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "massi"
+  },
+  "ta.natr": {
+    "name": "Normalized Average True Range",
+    "summary": "Normalize ATR by the price scale to compare relative volatility.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "natr"
+  },
+  "ta.pdist": {
+    "name": "Price distance",
+    "summary": "Combine OHLC movement distances to examine current-bar price activity.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "pdist"
+  },
+  "ta.rvi": {
+    "name": "Relative Volatility Index",
+    "summary": "Accumulate volatility according to rising and falling directions; this differs from relative vigor RVGI.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "rvi"
+  },
+  "ta.thermo": {
+    "name": "Elder Thermometer",
+    "summary": "Examine the intensity of high and low price changes, providing temperature, smoothing, and threshold states.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "thermo"
+  },
+  "ta.true_range": {
+    "name": "True Range",
+    "summary": "Take the maximum of the high-low range and gap ranges relative to the previous close. With handle_na=True, a missing previous close falls back to H-L and the current Close may be missing; non-finite or inverted H/L is invalid. The default retains the previous output.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "true_range"
+  },
+  "ta.ui": {
+    "name": "Ulcer Index",
+    "summary": "Measure downside volatility using mean squared drawdown, assigning greater weight to larger drawdowns.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ui"
+  },
+  "ta.ad": {
+    "name": "Accumulation/Distribution Line",
+    "summary": "Allocate volume according to the close's position within the high-low range and accumulate the result.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ad"
+  },
+  "ta.adosc": {
+    "name": "Chaikin Accumulation/Distribution Oscillator",
+    "summary": "Compute the difference between fast and slow smoothed accumulation/distribution values.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "adosc"
+  },
+  "ta.aobv": {
+    "name": "Archer On-Balance Volume",
+    "summary": "Add moving averages, range extremes, and trend states to OBV.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "obv"
+  },
+  "ta.cmf": {
+    "name": "Chaikin Money Flow",
+    "summary": "Combine the close's range position with volume to measure the window's money-flow tendency.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cmf"
+  },
+  "ta.efi": {
+    "name": "Elder Force Index",
+    "summary": "Combine price change and volume to measure the force of price movement.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "efi"
+  },
+  "ta.emv": {
+    "name": "Raw Ease of Movement",
+    "summary": "Measure the relationship between price-range movement and volume without subsequent smoothing.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "emv"
+  },
+  "ta.eom": {
+    "name": "Smoothed Ease of Movement",
+    "summary": "Smooth the relationship between price movement and volume to examine relative ease of movement.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "eom"
+  },
+  "ta.kvo": {
+    "name": "Klinger Volume Oscillator",
+    "summary": "Combine price and volume changes, providing a main line and signal line.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "kvo"
+  },
+  "ta.marketfi": {
+    "name": "Market Facilitation Index",
+    "summary": "Measure the high-low range per unit of volume; this differs from the money-flow MFI.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "marketfi"
+  },
+  "ta.mfi": {
+    "name": "Money Flow Index",
+    "summary": "Combine typical price and volume to compare positive and negative money flow.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "mfi"
+  },
+  "ta.nvi": {
+    "name": "Negative Volume Index",
+    "summary": "Update the index by price ratios when volume falls; missing values preserve internal state.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "nvi"
+  },
+  "ta.obv": {
+    "name": "On-Balance Volume",
+    "summary": "Accumulate volume according to whether prices rise or fall.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "obv"
+  },
+  "ta.pvi": {
+    "name": "Positive Volume Index",
+    "summary": "Update the index by price ratios when volume rises; missing values preserve internal state.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "pvi"
+  },
+  "ta.pvol": {
+    "name": "Price-volume product",
+    "summary": "Compute the product of price and volume with optional directional handling.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "pvol"
+  },
+  "ta.pvr": {
+    "name": "Price Volume Rank",
+    "summary": "Assign categorical ranks to combinations of rising/falling price and volume.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "pvr"
+  },
+  "ta.pvt": {
+    "name": "Price Volume Trend",
+    "summary": "Weight volume by the price rate of change and accumulate it.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "pvt"
+  },
+  "ta.vfi": {
+    "name": "Volume Flow Indicator",
+    "summary": "Combine a price-change threshold with volume to examine money-flow direction.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "vfi"
+  },
+  "ta.vosc": {
+    "name": "Volume Oscillator",
+    "summary": "Normalize the fast-minus-slow volume moving-average difference by the slow average.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "vosc"
+  },
+  "ta.vp": {
+    "name": "Volume Profile",
+    "summary": "Aggregate volume by price ranges; unavailable because its output is not a per-bar series on the same index."
+  },
+  "ta.wad": {
+    "name": "Williams Accumulation/Distribution",
+    "summary": "Accumulate directional pressure from price changes relative to the previous close.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "wad"
+  },
+  "ta.highest": {
+    "name": "Window highest value",
+    "summary": "Read the maximum valid value within the recent fixed window.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "highest"
+  },
+  "ta.lowest": {
+    "name": "Window lowest value",
+    "summary": "Read the minimum valid value within the recent fixed window.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "lowest"
+  },
+  "ta.highestbars": {
+    "name": "Highest-value position",
+    "summary": "Return the non-positive bar offset of the window maximum relative to the current bar; ties choose the rightmost position.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "highestbars"
+  },
+  "ta.lowestbars": {
+    "name": "Lowest-value position",
+    "summary": "Return the non-positive bar offset of the window minimum relative to the current bar; ties choose the rightmost position.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "lowestbars"
+  },
+  "ta.rolling_sum": {
+    "name": "Rolling sum",
+    "summary": "Compute the input sum within the recent fixed window.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "rolling_sum"
+  },
+  "ta.range": {
+    "name": "Window range",
+    "summary": "Compute the difference between the window maximum and minimum.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "range"
+  },
+  "ta.percentrank": {
+    "name": "Percentile rank",
+    "summary": "Measure the current input's relative rank within the window.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "percentrank"
+  },
+  "ta.rolling_count": {
+    "name": "Condition count",
+    "summary": "Count how often the condition holds within the window.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "rolling_count"
+  },
+  "ta.cum": {
+    "name": "Cumulative sum",
+    "summary": "Accumulate inputs in historical order; missing positions have no valid output, and subsequent valid values continue the prior total.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cum"
+  },
+  "ta.running_max": {
+    "name": "Running maximum",
+    "summary": "Recursively record the largest value observed in history.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "running_max"
+  },
+  "ta.running_min": {
+    "name": "Running minimum",
+    "summary": "Recursively record the smallest value observed in history.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "running_min"
+  },
+  "ta.change": {
+    "name": "Interval change",
+    "summary": "Compute the difference between the current input and the value at the specified historical interval.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "change"
+  },
+  "ta.shift": {
+    "name": "Historical shift",
+    "summary": "Read input from the specified number of bars ago; future shifts are unavailable.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "shift"
+  },
+  "ta.percentile_nearest_rank": {
+    "name": "Nearest-rank percentile",
+    "summary": "Read the specified window percentile using the nearest-rank rule.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "percentile_nearest_rank"
+  },
+  "ta.percentile_linear_interpolation": {
+    "name": "Interpolated percentile",
+    "summary": "Compute the specified window percentile using linear interpolation.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "percentile_linear_interpolation"
+  },
+  "ta.cross": {
+    "name": "Bidirectional crossover series",
+    "summary": "Mark crossings in either direction between the previous and current bars, returning a historical series.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cross"
+  },
+  "ta.crossover": {
+    "name": "Crossover series",
+    "summary": "Mark a crossover when the current left value exceeds the right and the previous left value was less than or equal to the right; return a historical series.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "crossover"
+  },
+  "ta.crossunder": {
+    "name": "Crossunder series",
+    "summary": "Mark a crossunder when the current left value is below the right and the previous left value was greater than or equal to the right; return a historical series.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "crossunder"
+  },
+  "ta.barssince": {
+    "name": "Bars since condition",
+    "summary": "Count bars since the most recent true condition; no valid result exists before the first occurrence.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "barssince"
+  },
+  "ta.valuewhen": {
+    "name": "Condition-event value",
+    "summary": "Return the input at the specified historical occurrence of a true condition; unconfirmed events are not written back into the past.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "valuewhen"
+  },
+  "ta.rising": {
+    "name": "Above preceding window test",
+    "summary": "Test whether the current value strictly exceeds the maximum of the preceding length bars; consecutive rises are not required.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "rising"
+  },
+  "ta.falling": {
+    "name": "Below preceding window test",
+    "summary": "Test whether the current value is strictly below the minimum of the preceding length bars; consecutive falls are not required.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "falling"
+  },
+  "ta.pivothigh": {
+    "name": "Confirmed pivot high",
+    "summary": "Output the high, original position, and confirmation position after the right window completes; do not backfill the original high.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "value"
+  },
+  "ta.pivotlow": {
+    "name": "Confirmed pivot low",
+    "summary": "Output the low, original position, and confirmation position after the right window completes; do not backfill the original low.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "value"
+  },
+  "ta.smi_stochastic": {
+    "name": "Stochastic Momentum Index",
+    "summary": "Smooth the price's distance from the window midpoint and normalize by the range; this differs from SMI Ergodic.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "smi"
+  },
+  "ta.crsi": {
+    "name": "Connors RSI",
+    "summary": "Combine price RSI, consecutive-rise/fall RSI, and rate-of-change rank.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "crsi"
+  },
+  "ta.pmo": {
+    "name": "Price Momentum Oscillator",
+    "summary": "Recursively smooth price momentum, providing a main line and signal line.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "pmo"
+  },
+  "ta.rmi": {
+    "name": "Relative Momentum Index",
+    "summary": "Construct relative strength using momentum over the specified interval rather than only adjacent prices.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "rmi"
+  },
+  "ta.alligator": {
+    "name": "Alligator moving averages",
+    "summary": "Output jaw, teeth, and lips lines with different smoothing periods; no plotting displacement is applied.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "jaw"
+  },
+  "ta.gator": {
+    "name": "Gator Oscillator",
+    "summary": "Examine distances between Alligator moving averages, providing upper and lower channels.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "upper"
+  },
+  "ta.atr_stop": {
+    "name": "ATR trailing stop",
+    "summary": "Recursively compute stop levels from price and ATR and output directional states.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "stop"
+  },
+  "ta.volatility_stop": {
+    "name": "Volatility trailing stop",
+    "summary": "Recursively compute stops from volatility and direction; output starts on the bar after the first reversal, without historical backfilling.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "stop"
+  },
+  "ta.ma_envelopes": {
+    "name": "Moving-average envelopes",
+    "summary": "Set upper and lower bands at a fixed proportion on either side of the moving average.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "middle"
+  },
+  "ta.starc": {
+    "name": "STARC Bands",
+    "summary": "Use a moving average as the center and ATR multiples for upper and lower bands.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "middle"
+  },
+  "ta.ac": {
+    "name": "Acceleration Oscillator",
+    "summary": "Compare momentum oscillator values with their smoothed values to examine momentum's rate of change.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ac"
+  },
+  "ta.ibs": {
+    "name": "Internal Bar Strength",
+    "summary": "Measure the close's position within the current high-low range.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "ibs"
+  },
+  "ta.frama": {
+    "name": "Fractal Adaptive Moving Average",
+    "summary": "Adjust smoothing speed according to the window's fractal characteristics.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "frama"
+  },
+  "ta.wavetrend": {
+    "name": "WaveTrend",
+    "summary": "Standardize and smooth typical-price deviation, providing a main wave line and signal line.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "wave"
+  },
+  "ta.adr": {
+    "name": "Average intrabar range",
+    "summary": "Average the input bars' high-low ranges; non-daily input is not automatically converted to daily data.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "adr"
+  },
+  "ta.rvol": {
+    "name": "Relative volume",
+    "summary": "Compare current volume with recent average volume.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "rvol"
+  },
+  "ta.rci": {
+    "name": "Rank Correlation Index",
+    "summary": "Compare price ranks with time ranks to examine monotonic price direction within the window.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "rci"
+  },
+  "ta.iii": {
+    "name": "Intraday Intensity Index",
+    "summary": "Combine the close's range position with volume to describe intraday pressure.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "iii"
+  },
+  "ta.wvad": {
+    "name": "Williams Variable Accumulation/Distribution",
+    "summary": "Weight volume by the open-close change relative to the high-low range.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "wvad"
+  },
+  "ta.pivot_points": {
+    "name": "Confirmed period pivots",
+    "summary": "Compute support and resistance from the previous complete period marked by explicit anchor values; Woodie additionally uses the new period's open. developing=True outputs cumulative levels for the current anchored interval; the first anchor bar is immediately available, invalid OHLC contaminates values until the next anchor, and Woodie forbids developing.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "p"
+  },
+  "ta.cdl_engulfing": {
+    "name": "Engulfing pattern",
+    "summary": "Identify engulfing relationships between adjacent candle bodies; scores retain direction and strength.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cdl_engulfing"
+  },
+  "ta.cdl_hammer": {
+    "name": "Hammer",
+    "summary": "Identify conditions such as a small body and long lower shadow, outputting a pattern score.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cdl_hammer"
+  },
+  "ta.cdl_shootingstar": {
+    "name": "Shooting Star",
+    "summary": "Identify conditions such as a small body and long upper shadow, outputting a pattern score.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cdl_shootingstar"
+  },
+  "ta.cdl_harami": {
+    "name": "Harami",
+    "summary": "Identify containment relationships between consecutive bodies; scores retain direction and strength.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cdl_harami"
+  },
+  "ta.cdl_morningstar": {
+    "name": "Morning Star",
+    "summary": "Identify a three-candle morning-star pattern; confirmation requires the third candle.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cdl_morningstar"
+  },
+  "ta.cdl_eveningstar": {
+    "name": "Evening Star",
+    "summary": "Identify a three-candle evening-star pattern; confirmation requires the third candle.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cdl_eveningstar"
+  },
+  "ta.cdl_marubozu": {
+    "name": "Marubozu",
+    "summary": "Identify body candles with very short shadows and output a directional score.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "cdl_marubozu"
+  },
+  "ta.anchored_vwap": {
+    "name": "Condition-anchored VWAP",
+    "summary": "Explicit 0/1 anchors reset before including the current observation; values are invalid before the first anchor, missing source or volume is skipped, zero volume retains an existing positive-weight mean, and negative volume is rejected.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "vwap"
+  },
+  "ta.anchored_vwap_bands": {
+    "name": "Condition-anchored VWAP bands",
+    "summary": "The center matches condition-anchored VWAP; outer bands use the volume-weighted population standard deviation. Accumulation or output overflow raises an error.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "vwap"
+  },
+  "ta.mode": {
+    "name": "Mode of finite observations",
+    "summary": "Return the mode of the most recent length finite observations; ties choose the smallest, non-finite values are skipped, and missing rows retain the result after the window fills.",
+    "example": "examples/advanced/indicator_reference.py",
+    "symbol": "main",
+    "channel": "mode"
+  }
+}

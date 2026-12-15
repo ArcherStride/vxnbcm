@@ -1,0 +1,13 @@
+[run]
+branch = True
+source = openbacktesting
+omit = */openbacktesting/test/*
+concurrency = multiprocessing,thread
+parallel = True
+sigterm = True
+
+[report]
+precision = 2
+show_missing = True
+# Do not use coverage default exclusion rules; type imports and docstrings with ellipses must not hide executable lines.
+exclude_lines =
